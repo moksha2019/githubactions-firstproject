@@ -7,6 +7,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name:run script
-        run:|
-          echo "Hellow world!!!!"
+      - name: Run script
+        run: |
+          echo "Hello world"
